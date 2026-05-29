@@ -1,0 +1,101 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--surface-100);
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+// styles for card PrimeNG
+.p-card {
+  width: 100%;
+  max-width: 400px;
+  box-shadow: var(--p-card-shadow);
+  border-radius: var(--border-radius);
+}
+
+.p-card-header h3 {
+  margin: 0;
+  padding: 1rem 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.field {
+  margin-bottom: 1.5rem;
+}
+
+// Styles for labels
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+// Styles for input fields (text fields, passwords)
+input.p-inputtext {
+  width: 100%;
+}
+
+// Styles for the form submission button
+.p-button {
+  width: 100%; // Button takes up the entire available width
+  // PrimeNG already provides good styles, but you can override them:
+  // padding: 0.75rem 1rem;
+  // font-size: 1rem;
+}
+
+// Styles for error messages (small.p-error)
+small.p-error {
+  display: block; // Each error message on a new line
+  color: var(--red-500); // Red color for error messages (from PrimeNG palette)
+  margin-top: 0.25rem; // Top margin
+  font-size: 0.8rem; // Smaller font size
+}
+
+// Styles for the card footer (where mode toggle buttons and "forgot password" are located)
+.p-card-footer {
+  padding-top: 1rem; // Top padding for the footer
+  border-top: 1px solid var(--surface-200); // Border separator
+  margin-top: 1.5rem; // Top margin from the main content
+}
+
+// Styles for buttons in the footer (text buttons)
+.p-button-text {
+  // color: var(--primary-color);
+}
+
+// PrimeFlex utilities styles for layout
+.flex {
+  display: flex;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.align-items-center {
+  align-items: center;
+}
+.min-h-screen {
+  min-height: 100vh;
+}
+.p-mt-2 {
+  margin-top: 0.5rem;
+}
+.p-mt-3 {
+  margin-top: 1rem;
+}
+.p-mt-4 {
+  margin-top: 1.5rem;
+}
+
+// Styles for mobile devices
+@media screen and (max-width: 576px) {
+  .p-card {
+    max-width: 95%; // Slightly less maximum width on very small screens
+  }
+}

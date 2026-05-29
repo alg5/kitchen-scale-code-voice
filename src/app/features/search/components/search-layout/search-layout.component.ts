@@ -1,0 +1,20 @@
+import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+import { SearchInputComponent } from '../search-input/search-input.component';
+
+@Component({
+  selector: 'spr-search-layout',
+  imports: [CommonModule, SearchInputComponent],
+  templateUrl: './search-layout.component.html',
+  styleUrl: './search-layout.component.scss',
+})
+export class SearchLayoutComponent {
+  searchTerm = '';
+
+  filters = {};
+
+  // событие от input
+  onSearch(term: string) {
+    this.searchTerm = term;
+  }
+}
